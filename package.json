@@ -1,0 +1,21 @@
+{
+  "name": "primo-preinterview",
+  "version": "0.0.1",
+  "description": "Primo Pre Interview Assignment",
+  "license": "ISC",
+  "author": "nattakit.somaram@gmail.com",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "tsx *.test.ts",
+    "run": "tsx index.ts",
+    "build": "tsc ./index.ts --outDir ./dist"
+  },
+  "dependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
